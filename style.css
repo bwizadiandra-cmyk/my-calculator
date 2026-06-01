@@ -1,0 +1,30 @@
+ body{
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 50px;
+            border: 2px solid #000;
+            padding: 20px;
+            width: 250px;
+            margin-left: auto;
+            margin-right: auto;
+            background-color: #615d61;
+            
+            
+        }
+
+        #screen{
+            width: 180px;
+            height: 35px;
+            font-size: 20px;
+            margin-bottom: 10px;
+            
+        }
+
+        button{
+            width: 40px;
+            height: 40px;
+            font-size: 18px;
+            margin: 2px;
+
+        }
+        
